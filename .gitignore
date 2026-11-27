@@ -1,0 +1,31 @@
+/node_modules/
+/build/
+/dist/
+/coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Temporary media storage and artifacts
+.tempmediaStorage/
+**/.tempmediaStorage/
+
+# Android Build & SDK files
+/.android-sdk/
+.android-sdk/
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+android/app/*.jks
+android/app/*.keystore
+*.jks
+*.keystore
+*.apk
+*.aab
+
+# Python cache
+**/__pycache__/
+*.pyc
+

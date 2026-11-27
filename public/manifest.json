@@ -1,0 +1,36 @@
+{
+  "id": "/",
+  "name": "رفيق المسلم - مؤذنك الإسلامي .. رفيقك في طريق الإيمان",
+  "short_name": "رفيق المسلم",
+  "description": "مؤذنك الإسلامي .. رفيقك في طريق الإيمان: تطبيق إسلامي شامل يعمل بدون إنترنت مع مواقيت الصلاة، الأذان التلقائي، أصوات الإقامة، القرآن الكريم كاملًا، الأذكار، الحج والعمرة، وقصص الأنبياء.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "fullscreen"],
+  "orientation": "portrait",
+  "background_color": "#EDF5EF",
+  "theme_color": "#075B40",
+  "dir": "rtl",
+  "lang": "ar",
+  "categories": ["lifestyle", "education", "books"],
+  "icons": [
+    {
+      "src": "/assets/icons/rafeeq-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icons/rafeeq-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icons/rafeeq-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
